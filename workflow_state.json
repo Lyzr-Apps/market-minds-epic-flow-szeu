@@ -1,0 +1,46 @@
+{
+  "app_name": "MarketMinds",
+  "created_at": "2026-02-21",
+  "agent_ids": {
+    "marketminds_coordinator": "6999693333bee1a8dbeac37b",
+    "market_sizing_agent": "6999691b9f3636d6dd809754",
+    "competitor_intelligence_agent": "6999691bdeebc613f1586664",
+    "demand_funding_agent": "6999691c3f15947a386b5b50"
+  },
+  "primary_agent_id": "6999693333bee1a8dbeac37b",
+  "manager_sub_agent_mapping": {
+    "6999693333bee1a8dbeac37b": [
+      "6999691b9f3636d6dd809754",
+      "6999691bdeebc613f1586664",
+      "6999691c3f15947a386b5b50"
+    ]
+  },
+  "agent_capabilities": {
+    "6999693333bee1a8dbeac37b": {
+      "file_output": true,
+      "image_output": false,
+      "voice": false
+    },
+    "6999691b9f3636d6dd809754": {
+      "file_output": false,
+      "image_output": false,
+      "voice": false
+    },
+    "6999691bdeebc613f1586664": {
+      "file_output": false,
+      "image_output": false,
+      "voice": false
+    },
+    "6999691c3f15947a386b5b50": {
+      "file_output": false,
+      "image_output": false,
+      "voice": false
+    }
+  },
+  "response_schemas": {
+    "marketminds_coordinator": "response_schemas/marketminds_coordinator_response.json",
+    "market_sizing_agent": "response_schemas/market_sizing_agent_response.json",
+    "competitor_intelligence_agent": "response_schemas/competitor_intelligence_agent_response.json",
+    "demand_funding_agent": "response_schemas/demand_funding_agent_response.json"
+  }
+}

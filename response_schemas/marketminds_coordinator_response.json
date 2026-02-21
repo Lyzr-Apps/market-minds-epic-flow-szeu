@@ -1,0 +1,40 @@
+{
+  "agent_name": "MarketMinds Coordinator",
+  "agent_id": "6999693333bee1a8dbeac37b",
+  "description": "Orchestrates the entire research workflow. Conducts conversational intake, dispatches to sub-agents, aggregates findings, generates strategic recommendations, and produces the final structured investor-ready report.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "assumptions": "string",
+    "market_opportunity": "string",
+    "competitive_landscape": "string",
+    "demand_signals": "string",
+    "funding_snapshot": "string",
+    "strategic_recommendations": "string",
+    "sources": "string",
+    "report_title": "string",
+    "conversation_response": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "assumptions": "sample string",
+    "market_opportunity": "sample string",
+    "competitive_landscape": "sample string",
+    "demand_signals": "sample string",
+    "funding_snapshot": "sample string",
+    "strategic_recommendations": "sample string",
+    "sources": "sample string",
+    "report_title": "sample string",
+    "conversation_response": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

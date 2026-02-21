@@ -1,0 +1,20 @@
+UI generation complete for MarketMinds application.
+
+Files modified:
+- /app/nextjs-project/app/globals.css - Heritage Dark theme CSS variables
+- /app/nextjs-project/app/layout.tsx - Updated metadata title and description
+- /app/nextjs-project/app/page.tsx - Complete MarketMinds application UI
+
+Features implemented:
+- Three-zone layout: collapsible sidebar, main chat area, contextual TOC panel
+- Conversational chat interface with agent message rendering
+- Full report rendering with collapsible sections (Executive Summary, Assumptions, Market Opportunity, Competitive Landscape, Demand Signals, Funding Snapshot, Strategic Recommendations, Sources)
+- TAM/SAM/SOM metric badge extraction from market opportunity text
+- Markdown renderer with table support
+- Session management with localStorage persistence
+- Sample data toggle
+- PDF download FAB
+- Loading skeleton with phased progress messages
+- Error boundary and error states
+- Agent status indicator
+- Responsive design

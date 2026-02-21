@@ -1,0 +1,100 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "MarketMinds Coordinator",
+        "nodeCategory": "agent",
+        "agent_id": "6999693333bee1a8dbeac37b"
+      },
+      {
+        "id": "market_sizing_agent",
+        "type": "Agent",
+        "label": "Market Sizing Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6999691b9f3636d6dd809754"
+      },
+      {
+        "id": "competitor_intel_agent",
+        "type": "Agent",
+        "label": "Competitor Intelligence Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6999691bdeebc613f1586664"
+      },
+      {
+        "id": "demand_funding_agent",
+        "type": "Agent",
+        "label": "Demand & Funding Agent",
+        "nodeCategory": "agent",
+        "agent_id": "6999691c3f15947a386b5b50"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Research Report",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "market_sizing_agent" },
+      { "source": "manager_agent", "target": "competitor_intel_agent" },
+      { "source": "manager_agent", "target": "demand_funding_agent" },
+      { "source": "market_sizing_agent", "target": "manager_agent" },
+      { "source": "competitor_intel_agent", "target": "manager_agent" },
+      { "source": "demand_funding_agent", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "output_node" }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "6999693333bee1a8dbeac37b",
+      "name": "MarketMinds Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "file_output": true,
+      "managed_agents": [
+        "6999691b9f3636d6dd809754",
+        "6999691bdeebc613f1586664",
+        "6999691c3f15947a386b5b50"
+      ]
+    },
+    {
+      "agent_id": "6999691b9f3636d6dd809754",
+      "name": "Market Sizing Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    {
+      "agent_id": "6999691bdeebc613f1586664",
+      "name": "Competitor Intelligence Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    {
+      "agent_id": "6999691c3f15947a386b5b50",
+      "name": "Demand & Funding Agent",
+      "type": "sub-agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1
+    }
+  ]
+}
